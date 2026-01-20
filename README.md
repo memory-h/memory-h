@@ -5,17 +5,17 @@
  <h4>Backend</h4>
  <ul>
    <li>Java, Spring Boot, Spring Security, JWT</li>
-   <li>Spring Data JPA, Spring Data Redis, Querydsl, MyBatis</li>
+   <li>Spring Data JPA, Spring Data Redis, QueryDSL, MyBatis</li>
  </ul>
  </div>
  <div>
 
- <h4>DataBase</h4>
+ <h4>Database</h4>
  <ul>
    <li>MySQL, MariaDB</li>
  </ul>
   
- <h4>DevOps</h4>
+ <h4>DevOps / Infra</h4>
  <ul>
    <li>Docker, GitHub Actions, AWS</li>
  </ul>
