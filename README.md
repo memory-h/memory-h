@@ -12,7 +12,7 @@
 
  <h4>Database</h4>
  <ul>
-   <li>MySQL, MariaDB</li>
+   <li>Oracle, PostgreSQL, MySQL, MariaDB</li>
  </ul>
   
  <h4>DevOps / Infra</h4>
